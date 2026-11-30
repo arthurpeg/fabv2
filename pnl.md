@@ -1,14 +1,13 @@
-# Suivi P&L des books FTMO (démo), au 26/11/2026 20:31 ET
+# Suivi P&L des books FTMO (démo), au 30/11/2026 09:30 ET
 
 Tous les essais FTMO sont additionnés comme un seul compte de 10 000 $ par book (tailles calculées sur ce nominal). Source : `live/etat/<book>/trades.csv` et `compte.json`.
 
-**Total A + B : -935.35 $ de trading** sur 17 trades (2 × 10 000 $ → 19,064.65 $) ; résultat FTMO virtuel -260.70 $.
+**Total A + B : -985.70 $ de trading** sur 18 trades (2 × 10 000 $ → 19,014.30 $) ; résultat FTMO virtuel -260.70 $.
 
 ### Dix dernières journées FTMO ($)
 
 | Jour | A | B | total |
 |---|---|---|---|
-| 2026-11-16 | -249.55 | +0.00 | -249.55 |
 | 2026-11-17 | -254.84 | +497.24 | +242.40 |
 | 2026-11-18 | -255.33 | -249.01 | -504.34 |
 | 2026-11-19 | -241.54 | -249.83 | -491.37 |
@@ -18,25 +17,26 @@ Tous les essais FTMO sont additionnés comme un seul compte de 10 000 $ par book
 | 2026-11-25 | -271.37 | -248.18 | -519.55 |
 | 2026-11-26 | +0.00 | -12.67 | -12.67 |
 | 2026-11-27 | +93.24 | +484.64 | +577.88 |
+| 2026-11-30 | -50.35 | +0.00 | -50.35 |
 
 ## Book A (mom)
 
-- **P&L cumulé, tous essais : -1,188.43 $** (-11.88 %) sur 9 trades, du 15/11/2026 au 26/11/2026
-- Compte continu : 8,811.57 $ ; plus gros creux -1,281.67 $ (-12.82 %)
-- Trades gagnants 22 % ; R net moyen -0.54 ; sorties : SL 7, TP 1, heure 1
+- **P&L cumulé, tous essais : -1,238.78 $** (-12.39 %) sur 10 trades, du 15/11/2026 au 30/11/2026
+- Compte continu : 8,761.22 $ ; plus gros creux -1,281.67 $ (-12.82 %)
+- Trades gagnants 20 % ; R net moyen -0.51 ; sorties : SL 7, heure 2, TP 1
 
 | Stratégie | Trades | P&L ($) | R net moyen | Spread entrée (pts) | Spread sortie (pts, max) | Glissement entrée (pts) |
 |---|---|---|---|---|---|---|
-| mom | 9 | -1,188.43 | -0.54 | 1.95 | 1.89 (1.95) | -0.76 |
+| mom | 10 | -1,238.78 | -0.51 | 1.95 | 1.90 (1.95) | -0.71 |
 
 Spread et glissement en points d'indice (1,5 pt supposé dans le backtest) ; glissement > 0 = exécuté plus cher que le prix affiché.
 
 | Essai MT5 | Trades | P&L ($) | Période |
 |---|---|---|---|
 | 511480419 | 4 | -1,001.26 | 15/11 → 18/11 |
-| 531542597 | 5 | -187.17 | 20/11 → 26/11 |
+| 531542597 | 6 | -237.52 | 20/11 → 30/11 |
 
-- **Compte FTMO virtuel** : éval, cycle -1.87 % (meilleur jour +4.96 %), évals achetées 2, rewards 0 (0.00 $) → **résultat FTMO virtuel -173.80 $** (rewards − frais d'éval)
+- **Compte FTMO virtuel** : éval, cycle -2.38 % (meilleur jour +4.96 %), évals achetées 2, rewards 0 (0.00 $) → **résultat FTMO virtuel -173.80 $** (rewards − frais d'éval)
   - 2026-11-19 éval perdu (-10.01 %) → nouvelle éval virtuelle (79 €)
 
 ## Book B (3n + M2)

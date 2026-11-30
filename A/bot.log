@@ -63,3 +63,6 @@
 2026-11-27 20:00:01 ET [A] mom : marché fermé ce soir à 20:00, pas d'entrée
 2026-11-28 20:00:01 ET [A] mom : marché fermé ce soir à 20:00, pas d'entrée
 2026-11-29 20:00:03 ET [A] OUVERT mom long 1.47 lots à 26994.38 (bid 26992.73, ask 26994.68, spread 1.95, glissement -0.30 pts) ; SL 168.0 pts, objectif 2.00 R, risque 2.50 % (éval virtuel), sortie prévue 30/11 09:29:57
+2026-11-30 09:29:57 ET [A] sortie à l'heure : mom ticket 204612264 (spread 1.95)
+2026-11-30 09:30:01 ET [A] FERMÉ mom (heure) à 26960.13 : -50.35 $ (-0.50 %, -0.20 R) ; compte virtuel éval -2.38 % ; P&L cumulé tous essais -1,238.78 $ sur 10 trades (compte continu 8,761.22 $)
+2026-11-30 09:30:04 ET [A] règle d'arrêt de mom : 17 trades, cumul -7.31 R, frontière -11.46 R (marge +4.16 R) ; évals perdues d'affilée 1 / 6
