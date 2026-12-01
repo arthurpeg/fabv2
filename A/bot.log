@@ -67,3 +67,4 @@
 2026-11-30 09:30:01 ET [A] FERMÉ mom (heure) à 26960.13 : -50.35 $ (-0.50 %, -0.20 R) ; compte virtuel éval -2.38 % ; P&L cumulé tous essais -1,238.78 $ sur 10 trades (compte continu 8,761.22 $)
 2026-11-30 09:30:04 ET [A] règle d'arrêt de mom : 17 trades, cumul -7.31 R, frontière -11.46 R (marge +4.16 R) ; évals perdues d'affilée 1 / 6
 2026-11-30 17:00:00 ET [A] fin de journée : éval virtuel -2.38 %, meilleur jour +4.96 %, rewards 0 (0.00 %)
+2026-11-30 20:00:03 ET [A] OUVERT mom long 1.81 lots à 27077.88 (bid 27075.23, ask 27077.18, spread 1.95, glissement +0.70 pts) ; SL 136.0 pts, objectif 2.00 R, risque 2.50 % (éval virtuel), sortie prévue 01/12 09:29:57
