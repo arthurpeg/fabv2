@@ -40,6 +40,7 @@ updated: 2026-11-22 21:02
 - **Plan FTMO retenu (2026-11-04)** : compte A = mom, compte B = 3n + M2, règle des annonces + cible + attente, éval 2,5 % / financé 1 %, scaling 10k → 400k ; détail dans [[wiki/experiments/propfirm-ftmo-option]] (section « Plan retenu »).
 - Reprendre les n° 10 à 13 dans `RESULTS.md` (les rapports existent, la synthèse s'arrête au n° 9).
 - Holdout NQ : plan figé au n° 26 (mom, M2, 3n SL, rebond) ; fenêtre 2026-08-29 → 11-03 déjà vue (avenant A), holdout officiel à partir du 2026-11-04. Télécharger chaque mois (`uv run python fetch_lse.py NASDAQ100 NQ futures 2026-01-01 <date>`) sans rien calculer ; 1re lecture le 2028-02-29 (Databento acheté à cette date).
+- **Rupture Nasdaq 23/5** (avenant B du n° 26) : noter au journal la date D effective du lancement (prévu le 2026-12-06). Mesure descriptive M1 le **2027-03-31** puis M2 le 2027-12-31 : `uv run python run_rupture_23_5.py --lecture 2027-03-31 --D <D>` (volumes et variances seulement, jamais de rendement moyen).
 - Or : fenêtre 16:00 → 19:00 NY autour de l'arrêt (+1,4 bp net, choisie après coup, nulle en 2016-19) : candidate au holdout, voir [[reports/gc_sessions_report]].
 - Paper trading : fade de gap indices (avec interrupteur de régime) et M2 NQ.
 - Or : continuation du mouvement 17:00 → 5:00 NY sur le reste du jour (pente 1,13, uniquement 2023-2026, trouvée parmi 23 coupures) : candidate au holdout, voir [[reports/gc_fattinger_report]].
