@@ -1,6 +1,6 @@
 ---
 type: hot
-updated: 2026-12-03 11:47
+updated: 2026-12-03 11:49
 ---
 
 > **Généré automatiquement par `wiki/update_hot.py` (hook Stop). Ne pas éditer à la main**, sauf le bloc « Prochaines actions », conservé à chaque régénération.
