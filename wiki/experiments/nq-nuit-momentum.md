@@ -40,6 +40,7 @@ Sélectionnée sur NQ parmi les règles de la [[wiki/research/recoltes-ssrn|réc
 - Les stops ne changent pas le Sharpe, mais réduisent à 1 le nombre de nuits sous −2 % (32 sans stop).
 
 ## Ouvert
+- **Rupture Nasdaq 23/5 (2026-12-06)** : la nuit des actions au comptant s'ouvre (21:00 → 04:00 ET, pause 20:00 → 21:00). Presque tout le holdout tombe après. Déclarée avant la date à l'avenant B du [[PREREGISTRATION_26]] (verdicts inchangés ; avant / après D rapporté sans verdict ; mesure descriptive K1-K6 de la structure du marché). Référence 2025-2026 : [[reports/rupture_23_5_reference]] (21:00 sans saut de variance aujourd'hui, K3 ≈ 0).
 - Concentration : ~40 % des R de 2016–2026 viennent des nuits NFP/CPI (9 % des nuits) ; « prime d'annonce » à tester seulement sur le holdout (n° 14).
 - Lisser le drawdown par la taille de position ou la diversification, pas par un filtre (n° 13).
 - Hypothèse non validée : F2 (après une nuit baissière) améliore le R par trade sur 2016–2026 et 2011–2015 ; à pré-enregistrer séparément sur le holdout. Même lecture avec le filtre 3 nuits de la stratégie transmise : +7,5 bps/nuit les nuits « 3n long » contre −0,8 sinon sur 2016-2024, mais inversé en 2025-26 ([[reports/nq_nuit_3n_vs_mom_report]]).
