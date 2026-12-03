@@ -2,7 +2,7 @@
  "nom": "book B",
  "phase": "éval",
  "P": 7.1080000000000005,
- "hi": 4.9724,
+ "hi": 7.1080000000000005,
  "best": 4.9724,
  "f0": "2026-11-17",
  "evals": 1,
@@ -10,7 +10,7 @@
  "rewards_pct": 0.0,
  "jour": "2026-12-03",
  "pnl_jour": 4.9021,
- "trade_jour": true,
+ "trade_jour": false,
  "mort_jour": false,
  "events": []
 }

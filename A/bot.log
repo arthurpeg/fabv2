@@ -78,3 +78,4 @@
 2026-12-02 20:00:02 ET [A] OUVERT mom long 2.09 lots à 27267.28 (bid 27265.53, ask 27267.48, spread 1.95, glissement -0.20 pts) ; SL 117.5 pts, objectif 2.00 R, risque 2.50 % (éval virtuel), sortie prévue 03/12 09:29:57
 2026-12-02 22:44:58 ET [A] FERMÉ mom (TP) à 27500.73 : +487.91 $ (+4.88 %, +1.99 R) ; compte virtuel éval +4.90 % ; P&L cumulé tous essais -511.68 $ sur 13 trades (compte continu 9,488.32 $)
 2026-12-02 22:44:59 ET [A] règle d'arrêt de mom : 20 trades, cumul -4.35 R, frontière -12.27 R (marge +7.92 R) ; évals perdues d'affilée 1 / 6
+2026-12-03 17:00:00 ET [A] fin de journée : éval virtuel +4.90 %, meilleur jour +4.96 %, rewards 0 (0.00 %)
