@@ -83,15 +83,18 @@ def nq_hourly_profile() -> None:
     prof.to_csv(OUT / "nq_hourly_profile.csv", index=False)
     fig, ax = plt.subplots(figsize=(6.3, 3.0))
     col = ["0.15" if abs(t) >= 1.96 else "0.65" for t in prof.t_nw]
-    ax.bar(range(len(prof)), prof.mean_bp, color=col, width=0.75)
+    # écart d'une case pour l'arrêt 17:00 → 18:00 ; 19:00 non étiqueté (collé à 18:30)
+    brk = list(prof.end).index("17:00")
+    xs = [i + (1 if i > brk else 0) for i in range(len(prof))]
+    ax.bar(xs, prof.mean_bp, color=col, width=0.75)
     ax.axhline(0, color="black", lw=0.6)
-    ticks = [i for i, s in enumerate(prof.end) if s.endswith(":00") or s == "18:30"]
-    ax.set_xticks(ticks, [prof.end[i] for i in ticks], rotation=60, fontsize=7.5)
+    ticks = [i for i, s in enumerate(prof.end) if (s.endswith(":00") and s != "19:00") or s == "18:30"]
+    ax.set_xticks([xs[i] for i in ticks], [prof.end[i] for i in ticks], rotation=60, fontsize=7.5)
     ax.set_xlabel("End of half-hour (ET)")
     ax.set_ylabel("Mean NQ return (bp)")
     top = ax.get_ylim()[1]
     for s, txt, ha in [("02:30", "Eurex core session 02:00 ", "right"), ("03:30", " London, Xetra 03:00", "left")]:
-        i = list(prof.end).index(s) - 0.5
+        i = xs[list(prof.end).index(s)] - 0.5
         ax.axvline(i, color="0.5", lw=0.5, ls="--")
         ax.text(i, top * 0.97, txt, ha=ha, va="top", fontsize=7.5, color="0.3")
     fig.tight_layout()

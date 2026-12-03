@@ -27,13 +27,15 @@ import pandas as pd
 import requests
 
 sys.stdout.reconfigure(encoding="utf-8")
-UA = {"User-Agent": "fabv2-research arthur.peg2@gmail.com"}
+# adresse de contact exigée par le BLS : variable CONTACT_EMAIL de .env (hors dépôt), lue à l'appel
+def ua() -> dict:
+    return {"User-Agent": f"fabv2-research {os.environ.get('CONTACT_EMAIL', '')}".strip()}
 START, END = "2010-06-01", "2026-08-28"
 OUT = Path("config/calendrier_macro_us.csv")
 
 
 def get(url: str) -> str:
-    r = requests.get(url, headers=UA, timeout=60)
+    r = requests.get(url, headers=ua(), timeout=60)
     r.raise_for_status()
     time.sleep(1.0)
     return r.text
