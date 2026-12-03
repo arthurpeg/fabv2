@@ -31,6 +31,7 @@ Stratégie transmise le 2026-11-03 (`scripts_strategies_NQ.zip` + artefact « Ra
 - Deux pièges sont documentés dans le rapport : la séance calculée sur un index tz-aware perd le lundi qui suit le passage à l'heure d'hiver, et vectorbt teste le stop sur toute la barre de sortie avant la sortie à l'open.
 
 ## Ouvert
+- **Rupture Nasdaq 23/5 (2026-12-06)** : la nuit des actions au comptant s'ouvre (21:00 → 04:00 ET, pause 20:00 → 21:00). Presque tout le holdout tombe après. Déclarée avant la date à l'avenant B du [[PREREGISTRATION_26]] (verdicts inchangés ; avant / après D rapporté sans verdict ; mesure descriptive K1-K6 de la structure du marché). Référence 2025-2026 : [[reports/rupture_23_5_reference]] (21:00 sans saut de variance aujourd'hui, K3 ≈ 0).
 - Le n° 24 rejette le filtre hors échantillon (2010-2015). Le holdout est pré-enregistré au [[PREREGISTRATION_26]] (H3 3n SL, H4 rebond après forte baisse ; lectures 2028-02-29, 2029-08-31, verdict 2031-08-29).
 - Pas indépendante de la [[wiki/experiments/nq-nuit-momentum|règle NQ de nuit]] : même retour à la moyenne (piste F2 du n° 13). Une combinaison doit être pré-enregistrée sur le holdout.
 - Stratégie 2 du zip (EMA 9:30 / M2) : refaite, puis rejetée hors échantillon au n° 25 ([[wiki/experiments/nq-ema930-m2]]).
