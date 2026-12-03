@@ -1,6 +1,6 @@
 ---
 type: hot
-updated: 2026-12-03 19:55
+updated: 2026-12-03 20:05
 ---
 
 > **Généré automatiquement par `wiki/update_hot.py` (hook Stop). Ne pas éditer à la main**, sauf le bloc « Prochaines actions », conservé à chaque régénération.
@@ -24,6 +24,7 @@ updated: 2026-12-03 19:55
 
 ## Dernières entrées du journal (8)
 
+- [2026-12-03] schema | Dépôt d'extrait public pour les papiers nuit et FX (github.com/arthurpeg/overnight-fx-research, local C:\Users\arthu\overnight-fx-research) : git filter-repo sur 266 fichiers (pré-enregistrements 10-17, 21, 24, 26-29, code, rapports, résultats, papiers), dates conservées, hash d'origine dans chaque message, mentions FTMO retirées de 2 fichiers non pré-enregistrés (prereg24_report, pyproject), anciens PDF retirés ; annexes des deux papiers repointées (nouveaux hashes, plus de « historique jamais réécrit ») | Pré-enregistrements identiques bit à bit ; aucune mention FTMO / compte / VPS dans l'historique de l'extrait ; papier prop firm non publié (risque de bannissement) ; reste à créer le dépôt GitHub, pousser, rendre fabv2 privé (accès VPS d'abord), Zenodo
 - [2026-12-03] fix | Papiers publics nuit et FX : date « revised December 2026 », figure 1 de la nuit (étiquettes 17:00 / 18:30 / 19:00 qui se chevauchaient ; arrêt CME montré par un trou), déclaration de conflit d'intérêts dans le papier sur la nuit (sans nommer la firme) ; e-mail retiré de build_calendar_macro.py (CONTACT_EMAIL dans .env) | aucun calcul ; papier prop firm gardé non publié (risque de bannissement) ; dépôt public qui expose les comptes : décision en suspens
 - [2026-12-03] prereg | Passage des actions Nasdaq en 23/5 (prévu le 2026-12-06 : nuit 21:00 → 04:00 ET, pause 20:00 → 21:00) déclaré avant la date : avenant B du n° 26 et avenant A du n° 32 (commit 4a748e2) ; règles, verdicts et dates inchangés, avant / après D rapporté sans verdict ; mesure descriptive de structure K1-K6 (run_rupture_23_5.py, hors compteur), lectures M1 2027-03-31 / M2 2027-12-31 | Référence 2025-01 → 2026-11-03 (457 séances) : K1 part de variance 21:00 → 04:00 = 0,121, K2 part de volume 0,070, K3 saut à 21:00 ≈ 0 (−0,04), K4 part 9:30-10:00 = 0,133, K5 variance nuit / jour plein 0,43, K6 spread 3 ticks ; Databento et LSE concordent (corrélation 0,99-1,00) ; détectable à M1 (≈ 75 séances, t ≥ 3) : K1 +0,02, K2 +0,008
 - [2026-11-26] decision | mom ne tient jamais plus d'une nuit : pas d'entrée sur une nuit qui enjambe un férié, en éval comme en financé (live/bot.py ev_mom ; garde-fou dans suivi : une position mom encore ouverte le lendemain de son entrée à 9:29:57 est fermée, « sortie ramenée » ; tests test_live 18/18, test_book_A_jour_ferie réécrit ; live/README) | Cause : position du 25/11 20:00 ET (1,19 lot, éval A) programmée jusqu'au 27/11 9:29:57 à travers Thanksgiving, contraire à la règle intraday de l'utilisateur ; fermée par le bot le 26/11 à 10:48 ET après la mise à jour (b0cdfcc) à 26 221,53, +93,24 $ (+0,38 R), éval A −1,87 %, règle d.arrêt 16 trades −7,10 R (marge +4,07 R) ; ≈ 9 nuits/an retirées (148 sur 3 981 séances 2011-2026), coût non chiffré
@@ -31,7 +32,6 @@ updated: 2026-12-03 19:55
 - [2026-11-22] schema | Bilan nuancé de la preuve hors échantillon de BB ajouté à sa page ; erreur corrigée dans les rapports ftmo_bb_options, ftmo_4comptes, ftmo_sans3n : mom a été validé hors échantillon (n° 11, NQ 2011-2015), seuls 3n et M2 (EMA 9:30) ont échoué (n° 24, 25) | aucun calcul
 - [2026-11-22] experiment | FTMO : hasard ou edge qui peut mourir en live (run_ftmo_edge_mort.py, hors compteur) : mom avec edge live = h × historique, h de −1 à 1, ré-échantillonnage pondéré | 2016-2026 cible+attente : intacte +783 $ / tentative 10k, morte (= hasard) +190 $, inversée −0,5 +57 $ ; le hasard ne gagne que si P(inversion) > 53-82 % ; garder les edges ; exploration
 - [2026-11-22] experiment | FTMO : remplacer 3n par BB (run_ftmo_sans3n.py, hors compteur) | Corrélation des R mom / 3n +0,45 ; 2 comptes : A mom + B (M2 puis BB) +3 894 $ contre plan +3 502 $ ; 3 comptes : option 2 (avec 3n) +4 971 $ contre +4 486 $ sans 3n ; exploration
-- [2026-11-22] experiment | FTMO jusqu'à 4 comptes (run_ftmo_4comptes.py, hors compteur) : plan, + C = BB, B séparé (B1 3n, B2 M2), 4 comptes | Plan +3 502 $ ; option 2 +4 971 $ ; B séparé +3 659 $ ; 4 comptes +5 129 $ ; C corrélé −0,43 avec A ; l'option 2 reste le meilleur compromis ; exploration
 
 ## Prochaines actions
 
