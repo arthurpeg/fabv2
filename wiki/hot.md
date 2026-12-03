@@ -1,6 +1,6 @@
 ---
 type: hot
-updated: 2026-12-03 11:49
+updated: 2026-12-03 19:47
 ---
 
 > **Généré automatiquement par `wiki/update_hot.py` (hook Stop). Ne pas éditer à la main**, sauf le bloc « Prochaines actions », conservé à chaque régénération.
@@ -10,7 +10,7 @@ updated: 2026-12-03 11:49
 - Compteur global d'essais : **2 127** (source : [[reports/propfirm_bb_report]])
 - Dernier pré-enregistrement : n° 32 ([[PREREGISTRATION_32]])
 - Idées abandonnées au registre : 54 ([[wiki/Failed Ideas/ledger]])
-- Dernière activité : 2026-11-26
+- Dernière activité : 2026-12-03
 
 ## Expériences ouvertes
 
@@ -24,6 +24,7 @@ updated: 2026-12-03 11:49
 
 ## Dernières entrées du journal (8)
 
+- [2026-12-03] prereg | Passage des actions Nasdaq en 23/5 (prévu le 2026-12-06 : nuit 21:00 → 04:00 ET, pause 20:00 → 21:00) déclaré avant la date : avenant B du n° 26 et avenant A du n° 32 (commit 4a748e2) ; règles, verdicts et dates inchangés, avant / après D rapporté sans verdict ; mesure descriptive de structure K1-K6 (run_rupture_23_5.py, hors compteur), lectures M1 2027-03-31 / M2 2027-12-31 | Référence 2025-01 → 2026-11-03 (457 séances) : K1 part de variance 21:00 → 04:00 = 0,121, K2 part de volume 0,070, K3 saut à 21:00 ≈ 0 (−0,04), K4 part 9:30-10:00 = 0,133, K5 variance nuit / jour plein 0,43, K6 spread 3 ticks ; Databento et LSE concordent (corrélation 0,99-1,00) ; détectable à M1 (≈ 75 séances, t ≥ 3) : K1 +0,02, K2 +0,008
 - [2026-11-26] decision | mom ne tient jamais plus d'une nuit : pas d'entrée sur une nuit qui enjambe un férié, en éval comme en financé (live/bot.py ev_mom ; garde-fou dans suivi : une position mom encore ouverte le lendemain de son entrée à 9:29:57 est fermée, « sortie ramenée » ; tests test_live 18/18, test_book_A_jour_ferie réécrit ; live/README) | Cause : position du 25/11 20:00 ET (1,19 lot, éval A) programmée jusqu'au 27/11 9:29:57 à travers Thanksgiving, contraire à la règle intraday de l'utilisateur ; fermée par le bot le 26/11 à 10:48 ET après la mise à jour (b0cdfcc) à 26 221,53, +93,24 $ (+0,38 R), éval A −1,87 %, règle d.arrêt 16 trades −7,10 R (marge +4,07 R) ; ≈ 9 nuits/an retirées (148 sur 3 981 séances 2011-2026), coût non chiffré
 - [2026-11-25] schema | Papiers publics (nuit, FX/yen, prop firm) passés en version complète après un avis de relecteur : règles divulguées (mom SL 2 ATR / TP 5 ATR, 3n, M2), annexe des pré-enregistrements avec commits GitHub, corrections (Holm sur 21 tests, 2 694 jours, réplication « au centième » nuancée, p 0,0015 = bootstrap pré-enregistré), citations Krohn-Mueller-Whelan 2024, Carpenter 2000, Goetzmann-Ingersoll-Ross 2003, figures (make_paper_figures.py), contrôle du carry du yen au comptant (run_jpy_spot_carry.py, hors compteur), continuation de l'or retirée de « à surveiller » (n° 21) | Comptant 2016-2025 +1,74 bp (t 3,9) contre 6J +1,90 : pas le carry ; profil par demi-heure de NQ : ≈ 2/3 de la nuit avant 02:00 ET, +0,7 bp l'heure de l'ouverture d'Eurex ; n° 10 à 17 commités avec leurs résultats, ordre invérifiable (leçon 10 bis)
 - [2026-11-22] schema | Bilan nuancé de la preuve hors échantillon de BB ajouté à sa page ; erreur corrigée dans les rapports ftmo_bb_options, ftmo_4comptes, ftmo_sans3n : mom a été validé hors échantillon (n° 11, NQ 2011-2015), seuls 3n et M2 (EMA 9:30) ont échoué (n° 24, 25) | aucun calcul
@@ -31,7 +32,6 @@ updated: 2026-12-03 11:49
 - [2026-11-22] experiment | FTMO : remplacer 3n par BB (run_ftmo_sans3n.py, hors compteur) | Corrélation des R mom / 3n +0,45 ; 2 comptes : A mom + B (M2 puis BB) +3 894 $ contre plan +3 502 $ ; 3 comptes : option 2 (avec 3n) +4 971 $ contre +4 486 $ sans 3n ; exploration
 - [2026-11-22] experiment | FTMO jusqu'à 4 comptes (run_ftmo_4comptes.py, hors compteur) : plan, + C = BB, B séparé (B1 3n, B2 M2), 4 comptes | Plan +3 502 $ ; option 2 +4 971 $ ; B séparé +3 659 $ ; 4 comptes +5 129 $ ; C corrélé −0,43 avec A ; l'option 2 reste le meilleur compromis ; exploration
 - [2026-11-22] experiment | FTMO : ajouter BB au plan retenu (run_ftmo_bb_options.py, hors compteur) : option 1 A = mom + BB l'après-midi, option 2 compte C = BB ; 494 départs 2016-2025, 12 mois | Plan +3 502 $ ; option 1 +3 749 $ (+7 %) ; option 2 +4 971 $ (+42 %, C +1 469 $) ; creux −1 043 $ ; exploration, BB non validé (n° 32)
-- [2026-11-22] prereg | Statut de BB corrigé (n'était pas en paper trading, pas dans le n° 26 ; le 0,55 de 2010-2015 était la variante S1) ; n° 32 : forward de BB (H1 référence, H2 prop firm mode A SL 0,25 ATR TP 2R un trade par jour) sur NQ à partir du 2026-11-04, lectures 2028-02-29 / 2029-08-31 / 2031-08-29, fenêtre LSE 2026-08-29 → 11-03 exclue ; compteur 2 127 → 2 129 | aucun calcul
 
 ## Prochaines actions
 
