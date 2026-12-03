@@ -37,3 +37,7 @@ Rapporté sans verdict : $ par an, Sharpe, pire creux, gagnants, sorties par typ
 ## Interdits
 
 Entre deux lectures, **interdit** de calculer sur ces données un prix, un rendement, un signal ou un P&L de H1 ou H2. Si BB est un jour tradé par le bot (paper ou réel), ses résultats live ne servent pas au verdict et ne doivent pas être agrégés avant les lectures. On ne change ni les règles, ni le coût, ni les seuils, ni les dates, ni la source (sauf indisponibilité de Databento). Aucun filtre ajouté.
+
+## Avenant A (2026-12-03, commité avant le passage du Nasdaq en 23/5)
+
+Le passage des actions Nasdaq en 23/5 (prévu le 2026-12-06) et la mesure de structure de marché associée sont déclarés à l'[avenant B du n° 26](PREREGISTRATION_26.md). Pour le n° 32 : H1 et H2, règles, coûts, seuils et dates ne changent pas ; aux lectures, les statistiques de H1 et H2 sont aussi rapportées sans verdict avant et à partir de la date de rupture D définie là-bas.
