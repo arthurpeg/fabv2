@@ -92,3 +92,5 @@
 2026-12-03 09:35:01 ET [B] M2 2026-12-03 : sens +1, force 2.27, retournement +9.2 bps → SIGNAL ; 3n de la nuit : {'raison': 'TP', 'pnl': 4.9021}
 2026-12-03 09:35:01 ET [B] M2 : 3n sorti au TP cette nuit, pas de M2
 2026-12-03 17:00:00 ET [B] fin de journée : éval virtuel +7.11 %, meilleur jour +4.97 %, rewards 0 (0.00 %)
+2026-12-03 20:05:01 ET [B] 3n 2026-12-04 : somme des 3 nuits -8.5 bps → LONG
+2026-12-03 20:05:01 ET [B] OUVERT 3n long 2.17 lots à 27657.68 (bid 27655.23, ask 27657.18, spread 1.95, glissement +0.50 pts) ; SL 113.1 pts, objectif 1.19 R, risque 2.50 % (éval virtuel), sortie prévue 04/12 03:00:01
