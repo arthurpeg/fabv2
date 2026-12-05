@@ -97,3 +97,4 @@
 2026-12-03 21:11:58 ET [B] FERMÉ 3n (SL) à 27523.53 : -291.11 $ (-2.91 %, -1.19 R) ; compte virtuel éval +4.20 % ; P&L cumulé tous essais +419.69 $ sur 11 trades (compte continu 10,419.69 $)
 2026-12-04 09:35:01 ET [B] M2 2026-12-04 : sens +1, force 1.29, retournement +102.4 bps → rien ; 3n de la nuit : {'raison': 'SL', 'pnl': -2.9111000000000002}
 2026-12-04 17:00:00 ET [B] fin de journée : éval virtuel +4.20 %, meilleur jour +4.97 %, rewards 0 (0.00 %)
+2026-12-04 20:05:01 ET [B] 3n 2026-12-05 : marché fermé à 20:05
