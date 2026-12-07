@@ -104,3 +104,4 @@
 2026-12-07 03:00:01 ET [B] sortie à l'heure : 3n ticket 190140881 (spread 1.45)
 2026-12-07 03:00:03 ET [B] FERMÉ 3n (heure) à 26776.13 : +171.87 $ (+1.72 %, +0.70 R) ; compte virtuel éval +5.92 % ; P&L cumulé tous essais +591.56 $ sur 12 trades (compte continu 10,591.56 $)
 2026-12-07 09:35:03 ET [B] M2 2026-12-07 : sens -1, force 1.81, retournement +130.6 bps → rien ; 3n de la nuit : {'raison': 'heure', 'pnl': 1.7187000000000001}
+2026-12-07 17:00:00 ET [B] fin de journée : éval virtuel +5.92 %, meilleur jour +4.97 %, rewards 0 (0.00 %)
