@@ -101,3 +101,5 @@
 2026-12-05 20:05:01 ET [B] 3n 2026-12-06 : marché fermé à 20:05
 2026-12-06 20:05:03 ET [B] 3n 2026-12-07 : somme des 3 nuits -282.7 bps → LONG
 2026-12-06 20:05:03 ET [B] OUVERT 3n long 1.37 lots à 26650.68 (bid 26648.23, ask 26650.58, spread 2.35, glissement +0.10 pts) ; SL 179.0 pts, objectif 2.00 R, risque 2.50 % (éval virtuel), sortie prévue 07/12 03:00:01
+2026-12-07 03:00:01 ET [B] sortie à l'heure : 3n ticket 190140881 (spread 1.45)
+2026-12-07 03:00:03 ET [B] FERMÉ 3n (heure) à 26776.13 : +171.87 $ (+1.72 %, +0.70 R) ; compte virtuel éval +5.92 % ; P&L cumulé tous essais +591.56 $ sur 12 trades (compte continu 10,591.56 $)

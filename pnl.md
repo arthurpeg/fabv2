@@ -1,8 +1,8 @@
-# Suivi P&L des books FTMO (démo), au 06/12/2026 20:05 ET
+# Suivi P&L des books FTMO (démo), au 07/12/2026 03:00 ET
 
 Tous les essais FTMO sont additionnés comme un seul compte de 10 000 $ par book (tailles calculées sur ce nominal). Source : `live/etat/<book>/trades.csv` et `compte.json`.
 
-**Total A + B : -595.97 $ de trading** sur 26 trades (2 × 10 000 $ → 19,404.03 $) ; résultat FTMO virtuel -260.70 $.
+**Total A + B : -424.10 $ de trading** sur 27 trades (2 × 10 000 $ → 19,575.90 $) ; résultat FTMO virtuel -260.70 $.
 
 ### Dix dernières journées FTMO ($)
 
@@ -17,7 +17,7 @@ Tous les essais FTMO sont additionnés comme un seul compte de 10 000 $ par book
 | 2026-12-02 | -249.78 | -32.49 | -282.27 |
 | 2026-12-03 | +487.91 | +490.21 | +978.12 |
 | 2026-12-04 | -250.74 | -291.11 | -541.85 |
-| 2026-12-07 | -253.24 | +0.00 | -253.24 |
+| 2026-12-07 | -253.24 | +171.87 | -81.37 |
 
 ## Book A (mom)
 
@@ -41,19 +41,19 @@ Spread et glissement en points d'indice (1,5 pt supposé dans le backtest) ; gli
 
 ## Book B (3n + M2)
 
-- **P&L cumulé, tous essais : +419.69 $** (+4.20 %) sur 11 trades, du 17/11/2026 au 03/12/2026
-- Compte continu : 10,419.69 $ ; plus gros creux -728.80 $ (-6.94 %)
-- Trades gagnants 45 % ; R net moyen +0.18 ; sorties : heure 4, SL 4, TP 3
+- **P&L cumulé, tous essais : +591.56 $** (+5.92 %) sur 12 trades, du 17/11/2026 au 07/12/2026
+- Compte continu : 10,591.56 $ ; plus gros creux -728.80 $ (-6.94 %)
+- Trades gagnants 50 % ; R net moyen +0.23 ; sorties : heure 5, SL 4, TP 3
 
 | Stratégie | Trades | P&L ($) | R net moyen | Spread entrée (pts) | Spread sortie (pts, max) | Glissement entrée (pts) |
 |---|---|---|---|---|---|---|
-| 3n | 8 | -3.43 | +0.00 | 1.95 | 1.92 (1.95) | -0.28 |
+| 3n | 9 | +168.44 | +0.08 | 1.99 | 1.87 (1.95) | -0.23 |
 | M2 | 3 | +423.12 | +0.67 | 1.45 | 1.45 (1.45) | -0.97 |
 
 Spread et glissement en points d'indice (1,5 pt supposé dans le backtest) ; glissement > 0 = exécuté plus cher que le prix affiché.
 
 | Essai MT5 | Trades | P&L ($) | Période |
 |---|---|---|---|
-| 541521340 | 11 | +419.69 | 17/11 → 03/12 |
+| 541521340 | 12 | +591.56 | 17/11 → 07/12 |
 
-- **Compte FTMO virtuel** : éval, cycle +4.20 % (meilleur jour +4.97 %), évals achetées 1, rewards 0 (0.00 $) → **résultat FTMO virtuel -86.90 $** (rewards − frais d'éval)
+- **Compte FTMO virtuel** : éval, cycle +5.92 % (meilleur jour +4.97 %), évals achetées 1, rewards 0 (0.00 $) → **résultat FTMO virtuel -86.90 $** (rewards − frais d'éval)
