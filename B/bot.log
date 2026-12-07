@@ -99,3 +99,5 @@
 2026-12-04 17:00:00 ET [B] fin de journée : éval virtuel +4.20 %, meilleur jour +4.97 %, rewards 0 (0.00 %)
 2026-12-04 20:05:01 ET [B] 3n 2026-12-05 : marché fermé à 20:05
 2026-12-05 20:05:01 ET [B] 3n 2026-12-06 : marché fermé à 20:05
+2026-12-06 20:05:03 ET [B] 3n 2026-12-07 : somme des 3 nuits -282.7 bps → LONG
+2026-12-06 20:05:03 ET [B] OUVERT 3n long 1.37 lots à 26650.68 (bid 26648.23, ask 26650.58, spread 2.35, glissement +0.10 pts) ; SL 179.0 pts, objectif 2.00 R, risque 2.50 % (éval virtuel), sortie prévue 07/12 03:00:01
