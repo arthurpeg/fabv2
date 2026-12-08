@@ -109,3 +109,4 @@
 2026-12-07 20:05:03 ET [B] OUVERT 3n long 2.02 lots à 26424.48 (bid 26422.13, ask 26423.58, spread 1.45, glissement +0.90 pts) ; SL 121.9 pts, objectif 1.67 R, risque 2.50 % (éval virtuel), sortie prévue 08/12 03:00:01
 2026-12-07 21:36:08 ET [B] FERMÉ 3n (TP) à 26626.83 : +408.75 $ (+4.09 %, +1.66 R) ; compte virtuel éval +10.00 % ; P&L cumulé tous essais +1,000.31 $ sur 13 trades (compte continu 11,000.31 $)
 2026-12-07 21:36:39 ET [B] objectif de l'essai atteint sur 541521340 (+10.00 %). Sans effet sur le plan : le compte virtuel garde l'objectif réel de +10 %. Si FTMO bloque l'essai, en créer un neuf
+2026-12-07 21:52:41 ET [B] !! TRADING DÉSACTIVÉ sur l'essai 541521340 depuis 5 min (objectif de l'essai atteint, perte max ou essai expiré) : créer un nouvel essai FTMO et s'y connecter
