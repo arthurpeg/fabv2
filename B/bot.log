@@ -105,3 +105,5 @@
 2026-12-07 03:00:03 ET [B] FERMÉ 3n (heure) à 26776.13 : +171.87 $ (+1.72 %, +0.70 R) ; compte virtuel éval +5.92 % ; P&L cumulé tous essais +591.56 $ sur 12 trades (compte continu 10,591.56 $)
 2026-12-07 09:35:03 ET [B] M2 2026-12-07 : sens -1, force 1.81, retournement +130.6 bps → rien ; 3n de la nuit : {'raison': 'heure', 'pnl': 1.7187000000000001}
 2026-12-07 17:00:00 ET [B] fin de journée : éval virtuel +5.92 %, meilleur jour +4.97 %, rewards 0 (0.00 %)
+2026-12-07 20:05:03 ET [B] 3n 2026-12-08 : somme des 3 nuits -146.7 bps → LONG
+2026-12-07 20:05:03 ET [B] OUVERT 3n long 2.02 lots à 26424.48 (bid 26422.13, ask 26423.58, spread 1.45, glissement +0.90 pts) ; SL 121.9 pts, objectif 1.67 R, risque 2.50 % (éval virtuel), sortie prévue 08/12 03:00:01
