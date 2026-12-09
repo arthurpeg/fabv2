@@ -228,7 +228,13 @@ class Bot:
             comptes[k] = dict(debut=f"{self.maintenant():%Y-%m-%d %H:%M}", solde_initial=c["balance"], alertes=[])
             self.save()
         e = comptes[k]
-        gain = (c["equity"] / e["solde_initial"] - 1) * 100 if e["solde_initial"] else 0.0
+        if not e["solde_initial"] and c["balance"] > 0:
+            # solde lu à 0 pendant la connexion du terminal (compte financé 510371967, 2026-12-09) : on reprend le 1er
+            # solde non nul, sinon les alertes d'objectif et de perte ne marchent pas
+            e["solde_initial"] = c["balance"]
+            self.log(f"solde initial du compte {k} : {c['balance']:,.2f} $")
+            self.save()
+        gain =(c["equity"] / e["solde_initial"] - 1) * 100 if e["solde_initial"] else 0.0
 
         def alerte(cle, msg):
             if cle not in e["alertes"]:

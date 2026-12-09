@@ -365,3 +365,24 @@ def test_mom_position_ouverte_sur_ferie_ramenee_a_une_nuit(tmp_path):
     bot.suivi(pd.Timestamp("2026-11-26 10:45:00", tz=NY))
     assert fermes == [1]
     assert "sortie ramenée" in (tmp_path / "A" / "bot.log").read_text(encoding="utf-8")
+
+
+def test_solde_initial_nul_repris(tmp_path):
+    """Compte lu à 0 $ pendant la connexion du terminal : le 1er solde non nul devient le solde initial."""
+    bot = _bot_A(tmp_path, "2026-12-09 13:43:11")
+    info = {"login": 510371967, "balance": 0.0, "equity": 0.0, "trade_ok": True}
+
+    class Faux:
+        def compte_info(self):
+            return dict(info)
+
+    bot.b = Faux()
+    bot.etat["reel"] = True
+    bot.controle_compte()
+    assert bot.etat["comptes"]["510371967"]["solde_initial"] == 0.0
+    info.update(balance=10_000.0, equity=10_000.0)
+    bot.controle_compte()
+    assert bot.etat["comptes"]["510371967"]["solde_initial"] == 10_000.0
+    info.update(equity=11_000.0)
+    bot.controle_compte()
+    assert "objectif de l'essai atteint" in (tmp_path / "A" / "bot.log").read_text(encoding="utf-8")
