@@ -131,3 +131,23 @@ Traceback (most recent call last):
     raise RuntimeError(f"ordre refusé : {None if res is None else (res.retcode, res.comment)} {mt5.last_error()}")
 RuntimeError: ordre refusé : (10017, 'Trade disabled') (1, 'Success')
 
+2026-12-09 09:35:03 ET [B] M2 2026-12-09 : sens +1, force 2.76, retournement +34.9 bps → SIGNAL ; 3n de la nuit : None
+2026-12-09 09:35:03 ET [B] ERREUR
+Traceback (most recent call last):
+  File "C:\fabv2\live\bot.py", line 629, in boucle
+    self.pas()
+    ~~~~~~~~^^
+  File "C:\fabv2\live\bot.py", line 600, in pas
+    self.ev_m2(now)
+    ~~~~~~~~~~^^^^^
+  File "C:\fabv2\live\bot.py", line 581, in ev_m2
+    self.jambe("M2", seance, s["side"], S.K_SL_M2 * s["atr15"], rho, sortie,
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+               dict(force=s["strength"], reversal_bps=s["reversal"], atr15=s["atr15"], x_nuit=x, base=base))
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\fabv2\live\bot.py", line 316, in jambe
+    fill = self.b.ouvre(side, vol, dist, obj * dist, f"{strat} {seance:%m%d}")
+  File "C:\fabv2\live\broker.py", line 142, in ouvre
+    raise RuntimeError(f"ordre refusé : {None if res is None else (res.retcode, res.comment)} {mt5.last_error()}")
+RuntimeError: ordre refusé : (10017, 'Trade disabled') (1, 'Success')
+
