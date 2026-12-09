@@ -178,3 +178,4 @@ ss
 2026-12-10 00:00:08 TESTS EN ECHEC sur 50478efdee8b5a6a1d28bd890f6630b29aad02cf : retour a 9d849cc78afcafae8eaa23a522e2ec61f9db71fb, les bots gardent l'ancien code
 ssF
 2026-12-10 00:06:24 TESTS EN ECHEC sur 962e463ab8f8c13e8c6e81b4917ab4a41c318580 : retour a 9d849cc78afcafae8eaa23a522e2ec61f9db71fb, les bots gardent l'ancien code
+2026-12-10 00:11:43 mise a jour 9d849cc -> 161904f, tests OK, bots relances : live/bot.py
