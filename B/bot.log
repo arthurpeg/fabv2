@@ -113,3 +113,21 @@
 2026-12-08 09:35:02 ET [B] M2 2026-12-08 : sens +1, force 0.37, retournement -13.0 bps → rien ; 3n de la nuit : {'raison': 'TP', 'pnl': 4.0875}
 2026-12-08 17:00:00 ET [B] COMPTE VIRTUEL : 2026-12-08 éval n° 1 validée → financé
 2026-12-08 17:00:00 ET [B] fin de journée : financé virtuel +0.00 %, meilleur jour +0.00 %, rewards 0 (0.00 %)
+2026-12-08 20:05:02 ET [B] 3n 2026-12-09 : somme des 3 nuits -106.7 bps → LONG
+2026-12-08 20:05:03 ET [B] ERREUR
+Traceback (most recent call last):
+  File "C:\fabv2\live\bot.py", line 629, in boucle
+    self.pas()
+    ~~~~~~~~^^
+  File "C:\fabv2\live\bot.py", line 599, in pas
+    self.ev_3n(now)
+    ~~~~~~~~~~^^^^^
+  File "C:\fabv2\live\bot.py", line 536, in ev_3n
+    self.jambe("3n", seance, 1, S.K_SL_NUIT * atr, base, hms(seance, 3, 0, 1), dict(r3_bps=r3, atr15=atr))
+    ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\fabv2\live\bot.py", line 316, in jambe
+    fill = self.b.ouvre(side, vol, dist, obj * dist, f"{strat} {seance:%m%d}")
+  File "C:\fabv2\live\broker.py", line 142, in ouvre
+    raise RuntimeError(f"ordre refusé : {None if res is None else (res.retcode, res.comment)} {mt5.last_error()}")
+RuntimeError: ordre refusé : (10017, 'Trade disabled') (1, 'Success')
+
