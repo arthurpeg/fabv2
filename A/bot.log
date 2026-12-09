@@ -102,3 +102,7 @@
 2026-12-09 18:12:02 ET [A] US100.cash : 1 $ par point et par lot, lot min 0.01, pas 0.01, digits 2
 2026-12-09 18:12:02 ET [A] démarrage (code 161904f) ; compte virtuel éval +2.26 %, 0 position(s) suivie(s)
 2026-12-09 18:12:02 ET [A] règle d'arrêt de mom : 24 trades, cumul -5.43 R, frontière -13.22 R (marge +7.79 R) ; évals perdues d'affilée 1 / 6
+2026-12-09 18:22:55 ET [A] MT5 connecté : compte 531542597 sur FTMO-Server3, solde 10,226.17 USD
+2026-12-09 18:22:55 ET [A] US100.cash : 1 $ par point et par lot, lot min 0.01, pas 0.01, digits 2
+2026-12-09 18:22:55 ET [A] démarrage (code a9efe74) ; compte virtuel éval +2.26 %, 0 position(s) suivie(s)
+2026-12-09 18:22:55 ET [A] règle d'arrêt de mom : 24 trades, cumul -5.43 R, frontière -13.22 R (marge +7.79 R) ; évals perdues d'affilée 1 / 6
