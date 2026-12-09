@@ -166,3 +166,5 @@
 2026-12-03 20:06:38 mise a jour 565b7fe -> 180810d, tests OK (code du bot inchange)
 2026-12-08 14:17:06 mise a jour 180810d -> e46b381, tests OK (code du bot inchange)
 2026-12-08 14:21:40 mise a jour e46b381 -> 9d849cc, tests OK (code du bot inchange)
+ss
+2026-12-09 19:51:42 TESTS EN ECHEC sur 0b18a0543f8aedaaf1d52241693828f2b6ce94c4 : retour a 9d849cc78afcafae8eaa23a522e2ec61f9db71fb, les bots gardent l'ancien code
