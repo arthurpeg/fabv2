@@ -151,3 +151,4 @@ Traceback (most recent call last):
     raise RuntimeError(f"ordre refusé : {None if res is None else (res.retcode, res.comment)} {mt5.last_error()}")
 RuntimeError: ordre refusé : (10017, 'Trade disabled') (1, 'Success')
 
+2026-12-09 13:43:11 ET [B] NOUVEL ESSAI MT5 détecté : 510371967 (solde 0.00 $). Le P&L cumulé et le compte virtuel continuent : on additionne comme si c'était le même compte
