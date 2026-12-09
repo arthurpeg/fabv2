@@ -168,3 +168,5 @@
 2026-12-08 14:21:40 mise a jour e46b381 -> 9d849cc, tests OK (code du bot inchange)
 ss
 2026-12-09 19:51:42 TESTS EN ECHEC sur 0b18a0543f8aedaaf1d52241693828f2b6ce94c4 : retour a 9d849cc78afcafae8eaa23a522e2ec61f9db71fb, les bots gardent l'ancien code
+ss
+2026-12-09 20:01:27 TESTS EN ECHEC sur 5ddd8b561b3cc42ea8587b09ed66edb1b828343f : retour a 9d849cc78afcafae8eaa23a522e2ec61f9db71fb, les bots gardent l'ancien code
