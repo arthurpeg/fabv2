@@ -1,7 +1,7 @@
 {
  "nom": "book A",
  "phase": "éval",
- "P": 4.765599999999999,
+ "P": 2.2616999999999994,
  "hi": 4.8957999999999995,
  "best": 4.9597,
  "f0": "2026-11-20",
@@ -9,8 +9,8 @@
  "rewards": 0,
  "rewards_pct": 0.0,
  "jour": "2026-12-09",
- "pnl_jour": 0.0,
- "trade_jour": false,
+ "pnl_jour": -2.5039,
+ "trade_jour": true,
  "mort_jour": false,
  "events": [
   "2026-11-19 éval perdu (-10.01 %) → nouvelle éval virtuelle (79 €)"
