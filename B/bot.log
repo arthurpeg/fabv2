@@ -162,3 +162,5 @@ RuntimeError: ordre refusé : (10017, 'Trade disabled') (1, 'Success')
 2026-12-09 18:23:43 ET [B] US100.cash : 1 $ par point et par lot, lot min 0.01, pas 0.01, digits 2
 2026-12-09 18:23:43 ET [B] démarrage (code a9efe74) ; compte virtuel financé +0.00 %, 0 position(s) suivie(s)
 2026-12-09 20:05:01 ET [B] 3n 2026-12-10 : somme des 3 nuits +91.3 bps → rien
+2026-12-10 09:35:01 ET [B] M2 2026-12-10 : sens +1, force 2.36, retournement +41.7 bps → SIGNAL ; 3n de la nuit : None
+2026-12-10 09:35:01 ET [B] OUVERT M2 long 0.31 lots à 26741.93 (bid 26738.68, ask 26740.13, spread 1.45, glissement +1.80 pts) ; SL 321.0 pts, objectif 2.00 R, risque 1.00 % (financé virtuel), sortie prévue 10/12 15:59:57
