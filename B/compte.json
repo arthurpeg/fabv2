@@ -4,13 +4,13 @@
  "P": -0.9993,
  "hi": 0.0,
  "best": 0.0,
- "f0": null,
+ "f0": "2026-12-10",
  "evals": 1,
  "rewards": 0,
  "rewards_pct": 0.0,
  "jour": "2026-12-10",
  "pnl_jour": -0.9993,
- "trade_jour": true,
+ "trade_jour": false,
  "mort_jour": false,
  "events": [
   "2026-12-08 éval n° 1 validée → financé"
