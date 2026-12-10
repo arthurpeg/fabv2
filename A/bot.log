@@ -106,3 +106,4 @@
 2026-12-09 18:22:55 ET [A] US100.cash : 1 $ par point et par lot, lot min 0.01, pas 0.01, digits 2
 2026-12-09 18:22:55 ET [A] démarrage (code a9efe74) ; compte virtuel éval +2.26 %, 0 position(s) suivie(s)
 2026-12-09 18:22:55 ET [A] règle d'arrêt de mom : 24 trades, cumul -5.43 R, frontière -13.22 R (marge +7.79 R) ; évals perdues d'affilée 1 / 6
+2026-12-09 20:00:01 ET [A] OUVERT mom long 0.95 lots à 26784.78 (bid 26779.93, ask 26781.38, spread 1.45, glissement +3.40 pts) ; SL 259.6 pts, objectif 2.00 R, risque 2.50 % (éval virtuel), sortie prévue 10/12 09:29:57
