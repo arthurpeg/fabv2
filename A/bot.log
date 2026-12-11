@@ -113,3 +113,7 @@
 2026-12-10 20:00:01 ET [A] OUVERT mom long 1.4 lots à 25880.38 (bid 25876.53, ask 25878.48, spread 1.95, glissement +1.90 pts) ; SL 175.8 pts, objectif 2.00 R, risque 2.50 % (éval virtuel), sortie prévue 11/12 09:29:57
 2026-12-10 20:50:26 ET [A] FERMÉ mom (SL) à 25702.13 : -249.55 $ (-2.50 %, -1.01 R) ; compte virtuel éval -2.75 % ; P&L cumulé tous essais -1,276.72 $ sur 19 trades (compte continu 8,723.28 $)
 2026-12-10 20:50:26 ET [A] règle d'arrêt de mom : 26 trades, cumul -7.47 R, frontière -13.65 R (marge +6.18 R) ; évals perdues d'affilée 1 / 6
+2026-12-11 16:24:14 ET [A] MT5 connecté : compte 531542597 sur FTMO-Server3, solde 9,724.54 USD
+2026-12-11 16:24:14 ET [A] US100.cash : 1 $ par point et par lot, lot min 0.01, pas 0.01, digits 2
+2026-12-11 16:24:14 ET [A] démarrage (code dae0f05) ; compte virtuel éval -2.75 %, 0 position(s) suivie(s)
+2026-12-11 16:24:14 ET [A] règle d'arrêt de mom : 26 trades, cumul -7.47 R, frontière -13.65 R (marge +6.18 R) ; évals perdues d'affilée 1 / 6
