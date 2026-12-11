@@ -168,3 +168,5 @@ RuntimeError: ordre refusé : (10017, 'Trade disabled') (1, 'Success')
 2026-12-10 17:00:00 ET [B] fin de journée : financé virtuel -1.00 %, meilleur jour +0.00 %, rewards 0 (0.00 %)
 2026-12-10 20:05:01 ET [B] 3n 2026-12-11 : somme des 3 nuits -26.6 bps → LONG
 2026-12-10 20:05:01 ET [B] OUVERT 3n long 0.56 lots à 25870.08 (bid 25868.63, ask 25870.58, spread 1.95, glissement -0.50 pts) ; SL 175.8 pts, objectif 2.00 R, risque 1.00 % (financé virtuel), sortie prévue 11/12 03:00:01
+2026-12-11 03:00:01 ET [B] sortie à l'heure : 3n ticket 315650461 (spread 1.95)
+2026-12-11 03:00:02 ET [B] FERMÉ 3n (heure) à 25724.33 : -81.62 $ (-0.82 %, -0.83 R) ; compte virtuel financé -1.82 % ; P&L cumulé tous essais +818.76 $ sur 15 trades (compte continu 10,818.76 $)
