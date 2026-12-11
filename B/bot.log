@@ -172,3 +172,5 @@ RuntimeError: ordre refusé : (10017, 'Trade disabled') (1, 'Success')
 2026-12-11 03:00:02 ET [B] FERMÉ 3n (heure) à 25724.33 : -81.62 $ (-0.82 %, -0.83 R) ; compte virtuel financé -1.82 % ; P&L cumulé tous essais +818.76 $ sur 15 trades (compte continu 10,818.76 $)
 2026-12-11 09:35:01 ET [B] M2 2026-12-11 : sens +1, force 0.48, retournement -285.5 bps → SIGNAL ; 3n de la nuit : {'raison': 'heure', 'pnl': -0.8162}
 2026-12-11 09:35:02 ET [B] OUVERT M2 long 0.07 lots à 26070.18 (bid 26067.63, ask 26069.08, spread 1.45, glissement +1.10 pts) ; SL 257.4 pts, objectif 2.00 R, risque 0.18 % (financé virtuel), sortie prévue 11/12 15:59:57
+2026-12-11 15:59:57 ET [B] sortie à l'heure : M2 ticket 315868472 (spread 1.45)
+2026-12-11 15:59:58 ET [B] FERMÉ M2 (heure) à 26287.33 : +15.20 $ (+0.15 %, +0.84 R) ; compte virtuel financé -1.66 % ; P&L cumulé tous essais +833.96 $ sur 16 trades (compte continu 10,833.96 $)
