@@ -118,3 +118,4 @@
 2026-12-11 16:24:14 ET [A] démarrage (code dae0f05) ; compte virtuel éval -2.75 %, 0 position(s) suivie(s)
 2026-12-11 16:24:14 ET [A] règle d'arrêt de mom : 26 trades, cumul -7.47 R, frontière -13.65 R (marge +6.18 R) ; évals perdues d'affilée 1 / 6
 2026-12-11 17:00:00 ET [A] fin de journée : éval virtuel -2.75 %, meilleur jour +4.96 %, rewards 0 (0.00 %)
+2026-12-11 20:00:01 ET [A] mom : marché fermé ce soir à 20:00, pas d'entrée
