@@ -121,3 +121,5 @@
 2026-12-11 20:00:01 ET [A] mom : marché fermé ce soir à 20:00, pas d'entrée
 2026-12-12 20:00:01 ET [A] mom : marché fermé ce soir à 20:00, pas d'entrée
 2026-12-13 20:00:02 ET [A] OUVERT mom long 1.63 lots à 26421.98 (bid 26419.83, ask 26421.78, spread 1.95, glissement +0.20 pts) ; SL 141.9 pts, objectif 2.00 R, risque 2.35 % (éval virtuel), sortie prévue 14/12 09:29:57
+2026-12-14 05:26:43 ET [A] FERMÉ mom (SL) à 26278.93 : -233.17 $ (-2.33 %, -1.01 R) ; compte virtuel éval -5.09 % ; P&L cumulé tous essais -1,509.89 $ sur 20 trades (compte continu 8,490.11 $)
+2026-12-14 05:26:43 ET [A] règle d'arrêt de mom : 27 trades, cumul -8.47 R, frontière -13.86 R (marge +5.38 R) ; évals perdues d'affilée 1 / 6
