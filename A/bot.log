@@ -130,3 +130,4 @@
 2026-12-15 20:00:04 ET [A] FERMÉ mom (heure) à 25675.03 : -3.98 $ (-0.04 %, -0.02 R) ; compte virtuel éval -0.04 % ; P&L cumulé tous essais -1,513.87 $ sur 21 trades (compte continu 8,486.13 $)
 2026-12-15 20:00:04 ET [A] règle d'arrêt de mom : 28 trades, cumul -8.49 R, frontière -14.06 R (marge +5.57 R) ; évals perdues d'affilée 2 / 6
 2026-12-15 20:04:54 ET [A] !! TRADING DÉSACTIVÉ sur l'essai 531542597 depuis 5 min (objectif de l'essai atteint, perte max ou essai expiré) : créer un nouvel essai FTMO et s'y connecter
+2026-12-16 17:00:00 ET [A] fin de journée : éval virtuel -0.04 %, meilleur jour +0.00 %, rewards 0 (0.00 %)
