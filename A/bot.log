@@ -129,3 +129,4 @@
 2026-12-15 20:00:01 ET [A] OUVERT mom long 1.56 lots à 25677.58 (bid 25675.13, ask 25677.08, spread 1.95, glissement +0.50 pts) ; SL 157.4 pts, objectif 2.00 R, risque 2.50 % (éval virtuel), sortie prévue 16/12 09:29:57
 2026-12-15 20:00:04 ET [A] FERMÉ mom (heure) à 25675.03 : -3.98 $ (-0.04 %, -0.02 R) ; compte virtuel éval -0.04 % ; P&L cumulé tous essais -1,513.87 $ sur 21 trades (compte continu 8,486.13 $)
 2026-12-15 20:00:04 ET [A] règle d'arrêt de mom : 28 trades, cumul -8.49 R, frontière -14.06 R (marge +5.57 R) ; évals perdues d'affilée 2 / 6
+2026-12-15 20:04:54 ET [A] !! TRADING DÉSACTIVÉ sur l'essai 531542597 depuis 5 min (objectif de l'essai atteint, perte max ou essai expiré) : créer un nouvel essai FTMO et s'y connecter
